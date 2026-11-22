@@ -39,6 +39,16 @@ A PHP-based media management application using Smarty and SQLite, featuring user
 ### [WorldOrbit](https://github.com/negurvulkan/worldorbit)
 A JavaScript toolkit and domain-specific language for describing and visualizing fictional orbital systems, distributed as an npm package.
 
+### AI-Assisted Development
+
+I actively integrate AI coding assistants into my development workflow, from prototyping and implementation to refactoring, debugging, and documentation.
+
+I use AI to accelerate development and explore solutions while maintaining a strong focus on software architecture, usability, maintainability, and code quality.
+
+My role extends beyond writing code: I define requirements, make product and architectural decisions, evaluate technical approaches, and coordinate development across the project lifecycle.
+
+I see AI-assisted development as an evolving engineering discipline that combines technical understanding, critical evaluation, and effective collaboration with intelligent tools.
+
 ## How I Work
 
 I value clean interfaces, understandable architecture, and software that solves real problems.
