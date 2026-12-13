@@ -1,5 +1,7 @@
 # Hanjo Winter
 
+<a href="https://lounge.ai/@negurvulkan"><img src="https://lounge.ai/api/badge/negurvulkan" alt="Hanjo Winter on AI Lounge" height="28"></a>
+
 ### Full-Stack Web Developer | Open Source Maintainer | UX & Product Thinking
 
 I build software with a focus on usability, maintainability, and practical solutions.
